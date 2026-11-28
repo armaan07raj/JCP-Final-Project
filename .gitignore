@@ -1,0 +1,32 @@
+# Data: raw scrapes + processed tables stay local (rebuild with `python -m src.collect` + notebook 01)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+*.gz
+
+# Small model artifacts ARE committed: the deployed dashboard reads them
+!artifacts/
+!artifacts/**
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

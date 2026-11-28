@@ -1,0 +1,6 @@
+# Extra tools for running the notebooks locally
+-r requirements.txt
+jupyter
+jupytext
+nbconvert
+ipykernel
