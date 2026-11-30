@@ -4,7 +4,7 @@
 
 JCP Final Project · Isaac, Junghwan, Armaan
 
-**Live dashboard:** [STREAMLIT_URL_HERE](STREAMLIT_URL_HERE)
+**Live dashboard:** [STREAMLIT_URL_HERE](https://jcp-final-project-3hdcfdeskvh3wsh7kkg7yt.streamlit.app/)
 
 We scraped every 10-Q and 10-K filed by today's S&P 500 companies since 2010, joined them with daily prices, engineered 30 features (fundamentals, valuation, momentum), and trained classifiers to predict whether a stock beats SPY over the **63 trading days after a filing**.
 
